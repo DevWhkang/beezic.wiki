@@ -1,10 +1,10 @@
-## - [Week 1](https://github.com/DevWhkang/beezic/wiki/Refactor-Week-1)
+## - [Refactor Week 1](https://github.com/DevWhkang/beezic/wiki/Refactor-Week-1)
   
-## - [Week 2](https://github.com/DevWhkang/beezic/wiki/Refactor-Week-2)
+## - [Refactor Week 2](https://github.com/DevWhkang/beezic/wiki/Refactor-Week-2)
   
-## - [Week 3](https://github.com/DevWhkang/beezic/wiki/Refactor-Week-3)
+## - [Refactor Week 3](https://github.com/DevWhkang/beezic/wiki/Refactor-Week-3)
   
-## - [Week 4](https://github.com/DevWhkang/beezic/wiki/Refactor-Week-4)
+## - [Refactor Week 4](https://github.com/DevWhkang/beezic/wiki/Refactor-Week-4)
   
 ***
 # EX)
