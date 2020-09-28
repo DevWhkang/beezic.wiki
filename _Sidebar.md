@@ -15,6 +15,5 @@
     - [[Sprint 2]]
     - [[Sprint 3]]
     - [[Sprint 4]]
-- [[ API Docs ]]
 - [[ Used Tech Stack ]]
 - [[ References ]]
