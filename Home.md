@@ -31,7 +31,7 @@
 <details>
     <summary>Firebase</summary>
 
-![firebase](https://user-images.githubusercontent.com/56540563/91290855-213b4380-e7cf-11ea-91dc-d7f51ee9d89d.png)
+![firestore](https://user-images.githubusercontent.com/56540563/94418556-857d6880-01bc-11eb-9910-8309af3fe7d1.jpeg)
 
 </details>
 
