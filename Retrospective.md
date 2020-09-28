@@ -1,10 +1,10 @@
-## - [Refactor Sprint 1](https://github.com/DevWhkang/beezic/wiki/Refactor-Sprint-1)
+## - [Sprint 1](https://github.com/DevWhkang/beezic/wiki/Sprint-1)
   
-## - [Refactor Sprint 2](https://github.com/DevWhkang/beezic/wiki/Refactor-Sprint-2)
+## - [Sprint 2](https://github.com/DevWhkang/beezic/wiki/Sprint-2)
   
-## - [Refactor Sprint 3](https://github.com/DevWhkang/beezic/wiki/Refactor-Sprint-3)
+## - [Sprint 3](https://github.com/DevWhkang/beezic/wiki/Sprint-3)
   
-## - [Refactor Sprint 4](https://github.com/DevWhkang/beezic/wiki/Refactor-Sprint-4)
+## - [Sprint 4](https://github.com/DevWhkang/beezic/wiki/Sprint-4)
   
 ---
    
