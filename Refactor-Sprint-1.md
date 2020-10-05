@@ -19,11 +19,11 @@
 ***
 | **5F** | **회고 내용** | 
 | :------------ | :----------- |
-| **Fact**  | 주요 사건에서 내 행동을 객관적으로 서술 |
-| **Feeling** | 그때 느꼈던 기분 | 
-| **Finding** | 사건에서 얻은 교훈 |
-| **Future Action** | 내가 앞으로 취할 행동 |
-| **Feedback** | 나의 행동에 대해 다른 참여자들이 피드백을 서술 |
+| **Fact**  | DetailInfoModel과 Store의 Types를 정리했다. |
+| **Feeling** | Type을 정리하는데 좀 익숙해진 듯 하다. | 
+| **Finding** | 천천히 조금씩 하자 |
+| **Future Action** | tsx 부분의 types를 정리하고 싶다. |
+| **Feedback** | 해피 추석 |
 ***
 
 ## 👥 Name: 임진성
